@@ -1,0 +1,68 @@
+body {
+    background-color: lightseagreen;
+}
+
+h1 {
+    color: thistle;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+h2 {
+    color: blueviolet;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.css {
+    background-color: rgb(90, 73, 123);
+    text-transform: capitalize;
+    font-size: larger;
+    text-align: center;
+    color: whitesmoke;
+}
+
+h3 {
+    color: darkslateblue;
+    font-style: italic;
+    text-decoration: underline;
+}
+
+h4 {
+    color: rgb(231, 17, 17);
+    text-transform: capitalize;
+}
+
+.intro {
+    background-color: hsl(144, 90%, 80%);
+    text-align: center;
+    font-style: italic;
+    text-transform: capitalize;
+}
+
+.mid {
+    background-color: hex (#11f1f5);
+    text-align: center;
+    text-transform: uppercase;
+    color: rgb(58, 3, 108);
+    font-weight: bolder;
+}
+
+.last {
+    background-color: black;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+div {
+    text-align: center;
+    background-color: #fde4d0;
+    border: 2px solid orange;
+    display: inline-block;
+    padding: 12px;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #333;
+}
